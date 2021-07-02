@@ -20,7 +20,7 @@ The original input image:
 
 [[images/103.jpg]]
 
-The rotated image:
+The rotated and rescaled image:
 
 [[images/_21_5162138.png]]
 
