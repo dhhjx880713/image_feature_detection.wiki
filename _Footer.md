@@ -25,4 +25,5 @@ Experiment Results:
 
 Evaluation on validation dataset
 |       |   error  | accuracy |
+|-------|----------|----------|
 | Res50 | 0.018098 | 0.996633 |
