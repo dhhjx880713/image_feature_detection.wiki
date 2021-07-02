@@ -21,3 +21,8 @@ The origin Res50 network is used as the base model, a fully-connected layer is a
 For the training, we split our dataset as training and validation with a ratio of 80%/20%. The model is trained by 100 epochs with a learning rate 0.0001.
 
 
+Experiment Results:
+
+Evaluation on validation dataset
+|       |   error  | accuracy |
+| Res50 | 0.018098 | 0.996633 |
