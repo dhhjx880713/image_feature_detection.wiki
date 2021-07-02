@@ -4,3 +4,15 @@ Hui Style architecture image classification
 
 Hui Sylte image:
 
+[[images/0df431adcbef7609db618f802a7b1ec87dd99ef5.jpg]][[images/0fe0c8bba2b51aa972f101c9ed218ba1.jpeg]]
+
+
+We take Hui Style architecture image classification as a binary classification task. We label all the Hui images as "positive samples". In order to create a "negative" dataset, we randomly sample [ImageNet](https://www.image-net.org/) to create an equal-size dataset.
+
+We apply the state-of-the-art model [Res50](https://towardsdatascience.com/understand-and-implement-resnet-50-with-tensorflow-2-0-1190b9b52691) for our custom dataset. We use a Res50 implementation on Tensorflow framework.
+
+The origin Res50 network is used as the base model, a fully-connected layer is added with 1024 neurons is added after the base model. For binary output, the output layer uses sigmoid as activation fucntion.
+
+For the training, we split our dataset as training and validation with a ratio of 80%/20%. The model is trained by 100 epochs with a learning rate 0.0001.
+
+
