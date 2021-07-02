@@ -13,6 +13,13 @@ In order to work in a general manner, we construct our "negative" dataset by inc
 
 [[images/n03028079_27577.JPEG]][[images/ILSVRC2012_val_00001144.JPEG]][[images/ILSVRC2012_val_00020003.JPEG]][[images/ILSVRC2012_val_00045866.JPEG]]
 
+# Data Augmentation
+Considering the size of our custom data is relatively small, we augment the original dataset by rotating, shifting, zooming and shfiting. 
+
+The original input image:
+
+
+
 
 We apply the state-of-the-art model [Res50](https://towardsdatascience.com/understand-and-implement-resnet-50-with-tensorflow-2-0-1190b9b52691) for our custom dataset. We use a Res50 implementation on Tensorflow framework.
 
