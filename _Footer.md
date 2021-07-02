@@ -18,7 +18,11 @@ Considering the size of our custom data is relatively small, we augment the orig
 
 The original input image:
 
+[[images/103.jpg]]
 
+The rotated image:
+
+[[images/_21_5162138.png]]
 
 
 We apply the state-of-the-art model [Res50](https://towardsdatascience.com/understand-and-implement-resnet-50-with-tensorflow-2-0-1190b9b52691) for our custom dataset. We use a Res50 implementation on Tensorflow framework.
