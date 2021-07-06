@@ -34,7 +34,7 @@ For the training, we split our dataset as training and validation with a ratio o
 
 Experiment Results:
 
-Evaluation on Machine Learning methods:
+Evaluation of Machine Learning methods:
 
 We test a series of conventional machine learning methods for binary classification on our data as the baseline:
 
@@ -47,12 +47,23 @@ LinearDiscriminant (LDA)
 GaussianNB (NB)
 SVM (SVM)
 
-training results
+training results:
+
 [[images/conventional_models_comparison.png]]
 
-test results
+test results:
+
 [[images/evaluation_on_test_data.png]]
 
+Accuracy on the test dataset
+|   Model   |    LR   |   LDA  |   KNN  |  CART  |   RF   |   NB   |   SVM  |
+|-----------|---------|--------|--------|--------|--------|--------|--------|
+| Accuracy  |0.7615894|0.764901|0.794702|0.963576|0.966887|0.642384|0.880795|
+
+
+Evaluation of Deep Learning methods:
+
+## Res50
 Evaluation on validation dataset
 |       |   error  | accuracy |
 |-------|----------|----------|
