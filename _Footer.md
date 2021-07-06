@@ -47,6 +47,8 @@ LinearDiscriminant (LDA)
 GaussianNB (NB)
 SVM (SVM)
 
+Because of the high dimensionality of image data, we apply PCA to reduce the dimension to 100.
+
 training results:
 
 [[images/conventional_models_comparison.png]]
