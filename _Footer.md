@@ -48,7 +48,10 @@ GaussianNB (NB)
 SVM (SVM)
 
 training results
+[[images/conventional_models_comparison.png]]
 
+test results
+[[images/evaluation_on_test_data.png]]
 
 Evaluation on validation dataset
 |       |   error  | accuracy |
