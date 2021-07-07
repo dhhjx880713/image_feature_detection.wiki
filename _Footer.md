@@ -40,11 +40,17 @@ We test a series of conventional machine learning methods for binary classificat
 
 The following methods are evaluated in our data:
 LogisticRegression (LR)
+
 DecisionTree (CART)
+
 RandomForest (RF)
+
 K-nearest Neighbors (KNN)
+
 LinearDiscriminant (LDA)
+
 GaussianNB (NB)
+
 SVM (SVM)
 
 Because of the high dimensionality of image data, we apply PCA to reduce the dimension to 100.
